@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Generador Eólico</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* Fondo animado */
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(270deg, #a8edea, #fed6e3, #a1c4fd, #c2e9fb);
+      background-size: 800% 800%;
+      animation: gradientMove 15s ease infinite;
+      color: #333;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.6);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      border-bottom: 4px solid #00f2fe;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+    nav {
+      background-color: rgba(0, 0, 0, 0.8);
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      margin: 10px 15px;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 8px 15px;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+    nav a:hover {
+      background-color: #00f2fe;
+      color: #000;
+    }
+
+    section {
+      background-color: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(6px);
+      border-radius: 15px;
+      padding: 50px 30px;
+      max-width: 1000px;
+      margin: 50px auto;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #0078ff;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    h3 {
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .card {
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      max-width: 300px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+    .card img {
+      max-width: 100%;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+    iframe {
+      max-width: 100%;
+      border-radius: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background-color: rgba(0, 0, 0, 0.85);
+      color: #00f2fe;
+      border-top: 4px solid #00f2fe;
+      font-family: 'Courier Prime', monospace; /* Fuente diferente para los integrantes */
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @media(max-width: 768px) {
+      .card-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mini Generador Eólico</h1>
+    <p>Aprende cómo aprovechar la energía del viento de manera educativa y sostenible</p>
+  </header>
+
+  <nav>
+    <a href="#proposito">Propósito</a>
+    <a href="#inicio">Inicio</a>
+    <a href="#historia">Historia</a>
+    <a href="#aplicaciones">Aplicaciones</a>
+    <a href="#leyes">Leyes y Física</a>
+    <a href="#video">Video</a>
+    <a href="#conclusion">Conclusión</a>
+    <a href="#referencias">Referencias</a>
+  </nav>
+
+  <!-- Propósito -->
+  <section id="proposito">
+    <h2>Propósito del Proyecto</h2>
+    <p>
+      El propósito de este proyecto es diseñar, construir y poner en funcionamiento un mini generador eólico como una alternativa práctica para mostrar la transformación de la energía cinética del viento en energía eléctrica. Con esta experiencia se busca que los estudiantes no solo comprendan el funcionamiento de una tecnología renovable, sino que también desarrollen una visión crítica y responsable sobre el uso de los recursos naturales.
+    </p>
+    <p>
+      El proyecto demuestra que la energía eólica no es exclusiva de grandes parques industriales, sino que también puede aplicarse a pequeña escala en contextos educativos o experimentales, fomentando la innovación, la creatividad y la conciencia ambiental.
+    </p>
+
+    <h3>Objetivo Principal</h3>
+    <p>
+      Promover el cuidado del medio ambiente mediante la creación de un mini generador eólico que muestre la importancia de aprovechar energías limpias y renovables, fortaleciendo los conocimientos científicos y tecnológicos de los estudiantes.
+    </p>
+  </section>
+
+  <!-- Inicio -->
+  <section id="inicio">
+    <h2>Inicio</h2>
+    <p>Bienvenido a nuestra página sobre mini generadores eólicos. Aquí encontrarás información, imágenes, videos y recursos que explican cómo funcionan y por qué son importantes.</p>
+  </section>
+
+  <!-- Historia -->
+  <section id="historia">
+    <h2>Historia</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="molinoantiguo.jpg" alt="Molino antiguo">
+        <h3>Orígenes</h3>
+        <p>Los molinos de viento se usaban desde la antigüedad para moler grano y bombear agua.</p>
+      </div>
+      <div class="card">
+        <img src="molinomoderno.jpg" alt="Generador moderno">
+        <h3>Generadores modernos</h3>
+        <p>La energía eólica moderna se desarrolla con turbinas y mini generadores para producir electricidad limpia.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Aplicaciones -->
+  <section id="aplicaciones">
+    <h2>Aplicaciones</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="generadordomestico.jpg" alt="Mini generador en casa">
+        <h3>Uso doméstico</h3>
+        <p>Pequeños generadores pueden alimentar dispositivos electrónicos en casas y escuelas.</p>
+      </div>
+      <div class="card">
+        <img src="generadorescuela.jpg" alt="Educación">
+        <h3>Educación</h3>
+        <p>Se usan en proyectos escolares para enseñar principios de energías renovables y física.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leyes -->
+  <section id="leyes">
+    <h2>Leyes y Física del Mini Generador</h2>
+    <div class="card-container">
+      <div class="card">
+        <h3>Leyes de Newton</h3>
+        <p>
+          - <strong>Primera Ley:</strong> El rotor permanece en reposo hasta que el viento ejerce fuerza sobre las palas.<br>
+          - <strong>Segunda Ley:</strong> La aceleración del rotor depende de la fuerza del viento y la masa de las palas.<br>
+          - <strong>Tercera Ley:</strong> Acción y reacción entre aire y rotor.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Primera Ley de la Termodinámica</h3>
+        <p>La energía no se crea ni se destruye, solo se transforma. En el generador, la energía cinética del viento se convierte en energía eléctrica.</p>
+      </div>
+      <div class="card">
+        <h3>Energía Renovable y Limpia</h3>
+        <p>Aprovecha el viento, una fuente inagotable y limpia, sin generar contaminantes.</p>
+      </div>
+      <div class="card">
+        <h3>Funcionamiento</h3>
+        <p>El viento hace girar las palas del rotor, que mueve un eje conectado a un generador. Este convierte la energía mecánica en eléctrica.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video -->
+  <section id="video">
+    <h2>Video Explicativo</h2>
+    <p style="text-align:center;">Observa este video para entender cómo funciona un mini generador eólico en la práctica.</p>
+    <div style="text-align:center;">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/3V7a_taSei0" title="Mini Generador Eólico" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- Conclusión -->
+  <section id="conclusion">
+    <h2>Conclusión</h2>
+    <p>La energía eólica es clave para un futuro sostenible. Los mini generadores fomentan la innovación, la educación y el cuidado del medio ambiente, aplicando principios físicos y termodinámicos en un proyecto práctico y educativo.</p>
+  </section>
+
+  <!-- Referencias -->
+  <section id="referencias">
+    <h2>Referencias</h2>
+    <ul>
+      <li><a href="https://www.nrel.gov" target="_blank">National Renewable Energy Laboratory</a></li>
+      <li><a href="https://www.iea.org/reports/renewable-energy-outlook-2023" target="_blank">Agencia Internacional de Energía</a></li>
+      <li><a href="https://es.wikipedia.org/wiki/Energ%C3%ADa_e%C3%B3lica" target="_blank">Wikipedia - Energía eólica</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Integrantes: Mateo Silva, Rodrigo García, Gabriel García, Arturo Nájera, David Silva, Héctor Hernández</p>
+    <p>9NO  "A"</P>
+  </footer>
+
+</body>
+</html>
